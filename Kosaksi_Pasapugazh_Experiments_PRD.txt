@@ -1,0 +1,115 @@
+
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+Product Name: Kosaksi Pasapugazh Experiments
+
+--------------------------------------------------
+
+1. Problem Statement
+Students and early-career learners in Data Science, Machine Learning, and AI often:
+- Rely heavily on tutorials without real-world application
+- Lack guidance on what to build and how to think
+- Do not gain confidence to contribute to open-source or production-level systems
+- Miss peer accountability and mentorship
+
+As a result, learners struggle to transition from learning concepts to building systems.
+
+--------------------------------------------------
+
+2. Target Users (Personas)
+
+Primary User:
+- College students / early professionals (0–3 years experience)
+- Background in CS / DS / Engineering
+- Comfortable with Python basics but unsure how to apply knowledge
+
+Secondary User:
+- Mentors / contributors from industry or academia
+- Interested in guiding, reviewing, and supporting meaningful projects
+
+--------------------------------------------------
+
+3. Value Proposition
+Kosaksi Pasapugazh Experiments helps learners move from tutorials to real-world ML systems
+through guided experiments, mentorship, and community-driven learning.
+
+--------------------------------------------------
+
+4. Product Goals & Success Criteria
+
+Goals:
+- Enable learners to build end-to-end ML/DS experiments
+- Develop system-level thinking, not just coding ability
+- Encourage contribution and open learning
+- Build learner confidence through execution
+
+Success Metrics:
+- Experiment completion rate
+- Learner retention across experiments
+- Number of meaningful contributions
+- Self-reported confidence improvement
+
+--------------------------------------------------
+
+5. Core Features (MVP)
+
+- Guided Experiments with real-world inspired problem statements
+- Learning-by-Building with emphasis on reasoning and trade-offs
+- Community & Mentorship through peer and mentor support
+- Recognition via participation certificates and contributor acknowledgment
+
+--------------------------------------------------
+
+6. User Journey (High-Level)
+
+1. Learner joins the Kosaksi community
+2. Selects or is assigned an experiment
+3. Builds incrementally with guidance
+4. Discusses design decisions and trade-offs
+5. Submits experiment or contributes
+6. Receives feedback and recognition
+
+--------------------------------------------------
+
+7. Roadmap (High-Level)
+
+Phase 1 – MVP:
+- Core experiments
+- Small learner cohort
+- Informal feedback
+
+Phase 2 – Structure:
+- Defined experiment tracks
+- Structured feedback loops and metrics
+- Mentor onboarding
+
+Phase 3 – Scale:
+- Public experiment repository
+- Strong open-source presence
+- Larger learner cohorts
+
+--------------------------------------------------
+
+8. Risks & Mitigations
+
+Risk: Learner drop-off
+Mitigation: Smaller experiments with clear milestones
+
+Risk: Mentor availability
+Mitigation: Peer reviews and asynchronous guidance
+
+Risk: Overcomplexity
+Mitigation: Start simple and iterate
+
+--------------------------------------------------
+
+9. Out of Scope
+
+- Paid certifications
+- Job placement guarantees
+- Formal academic credits
+
+--------------------------------------------------
+
+Summary
+Kosaksi Pasapugazh Experiments is a community-driven product focused on transforming learners
+into system thinkers through hands-on experiments and guided execution.
