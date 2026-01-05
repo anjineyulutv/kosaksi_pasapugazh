@@ -1,0 +1,161 @@
+PRODUCT MANAGEMENT CASE STUDY
+
+Product Name: Kosaksi Pasapugazh Experiments
+Product Type: Community-driven Applied AI/ML Learning Platform
+Duration: Ongoing
+Partners: Microsoft, People+AI
+Institutional Chapter: SASTRA,IIT Goa,St. Joseph’s (upcoming)
+
+==================================================
+
+1. Executive Summary
+
+Kosaksi Pasapugazh Experiments is a community-led, experiment-driven learning initiative designed to bridge the gap between theoretical learning and real-world system building in Data Science, Machine Learning, and AI. The product focuses on enabling learners to transition from passive consumption of tutorials to active construction of end-to-end systems through guided experiments, mentorship, and peer collaboration.
+
+As the Product Manager and Founder, I was responsible for end-to-end product ownership including problem identification, user research, roadmap definition, MVP execution, stakeholder management, and iterative improvement.
+
+==================================================
+
+2. Problem Statement
+
+Despite the abundance of online resources, students and early-career professionals struggle to apply their theoretical knowledge to real-world problems. Key challenges identified were:
+
+- Over-reliance on tutorials without hands-on system building
+- Lack of clarity on what to build and how to think through design trade-offs
+- Limited access to mentorship and peer accountability
+- Low confidence in contributing to open-source or production-level projects
+
+These gaps resulted in learners being underprepared for real-world roles despite having foundational knowledge.
+
+==================================================
+
+3. User Personas
+
+Primary Persona:
+- College students and early-career professionals (0–3 years experience)
+- Background in Computer Science, Data Science, or related fields
+- Familiar with Python and basic ML concepts but lacking applied experience
+
+Secondary Persona:
+- Industry professionals and academic contributors
+- Interested in mentoring, reviewing work, and supporting community learning
+
+==================================================
+
+4. Product Vision & Value Proposition
+
+Vision:
+To create a scalable ecosystem where learners develop system-level thinking through hands-on experimentation and community-driven learning.
+
+Value Proposition:
+Kosaksi Pasapugazh Experiments enables learners to move from tutorials to real-world ML systems through structured experiments, mentorship, and collaborative execution.
+
+==================================================
+
+5. Solution Overview
+
+The solution was designed as an experiment-first learning platform with the following core components:
+
+- Guided, real-world inspired experiments with clear objectives and constraints
+- Emphasis on reasoning, trade-offs, and design decisions over rote implementation
+- Community-driven learning with peer discussions and mentor feedback
+- Recognition mechanisms such as certificates and contributor acknowledgment
+
+==================================================
+
+6. Product Strategy & Roadmap
+
+Phase 1 – MVP:
+- Launch of initial experiments
+- Small learner cohorts
+- Informal feedback collection
+
+Phase 2 – Structure:
+- Defined experiment tracks
+- Introduction of metrics and feedback loops
+- Mentor onboarding framework
+
+Phase 3 – Scale:
+- Public experiment repositories
+- Institutional chapters (e.g., St. Joseph’s)
+- Strong open-source and partner-driven ecosystem
+
+==================================================
+
+7. Metrics & Success Criteria
+
+North Star Metric:
+- Percentage of learners completing an experiment end-to-end
+
+Supporting Metrics:
+- Weekly active learners
+- Experiment drop-off rates
+- Number of meaningful contributions
+- Learner feedback scores
+
+==================================================
+
+8. Stakeholder & Partnership Management
+
+Key stakeholders included:
+- Learners: primary users and contributors
+- Mentors: reviewers and guides
+- Industry Partners (Microsoft): ecosystem credibility and exposure
+- Community Partners (People+AI): responsible AI alignment
+- Academic Institutions (St. Joseph’s): learner onboarding and distribution
+
+Clear ownership and communication cadences were established to align expectations and execution.
+
+==================================================
+
+9. Go-To-Market Strategy
+
+Initial GTM focused on founder-led and community-driven channels:
+- Word-of-mouth referrals
+- Community outreach
+- Partner-backed visibility
+- Institutional chapter launches
+
+The strategy prioritized quality engagement and retention over rapid scale.
+
+==================================================
+
+10. Challenges & Trade-offs
+
+- Balancing depth of experiments with learner accessibility
+- Limited mentor availability at early stages
+- Decision to defer monetization to focus on learning outcomes
+
+Each trade-off was consciously made to preserve product quality and learner trust.
+
+==================================================
+
+11. Outcomes & Impact
+
+- Active learner participation across multiple experiments
+- Successful partnerships with Microsoft and People+AI
+- Expansion into institutional chapters, beginning with St. Joseph’s
+- Improved learner confidence and contribution readiness (qualitative feedback)
+
+==================================================
+
+12. Key Learnings
+
+- Structured experimentation accelerates deep learning
+- Community accountability significantly improves completion rates
+- Partnerships enhance credibility and distribution without immediate monetization
+
+==================================================
+
+13. Future Opportunities
+
+- Advanced experiment tracks
+- Scaled mentor onboarding
+- Partner-led challenges and experiments
+- Formalized metrics dashboards
+
+==================================================
+
+14. Conclusion
+
+Kosaksi Pasapugazh Experiments demonstrates how product management principles can be applied to a community-driven learning initiative. Through user-centric design, MVP execution, stakeholder collaboration, and iterative improvement, the product has evolved into a scalable ecosystem aligned with industry and academic partners.
