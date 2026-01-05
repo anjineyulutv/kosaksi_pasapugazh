@@ -1,0 +1,21 @@
+
+PRIORITIZATION TEMPLATE
+
+Backlog Items:
+1.
+2.
+3.
+
+Framework Used:
+(RICE / Impact-Effort / MoSCoW)
+
+Scoring:
+Item | Impact | Effort | Score
+-----|--------|--------|------
+
+Top Priorities:
+1.
+2.
+
+Rationale:
+(Why these were chosen)

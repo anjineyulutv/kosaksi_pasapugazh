@@ -1,0 +1,29 @@
+
+USER RESEARCH TEMPLATE
+
+Objective:
+(What are you trying to learn?)
+
+Target Users:
+(Who did you talk to?)
+
+Method:
+(Interviews / Surveys / Observation)
+
+Key Questions Asked:
+1.
+2.
+3.
+
+Insights:
+- Insight 1
+- Insight 2
+
+User Pain Points:
+-
+
+Jobs-To-Be-Done (JTBD):
+When ________, users want to ________, so that ________.
+
+Implications for Product:
+-

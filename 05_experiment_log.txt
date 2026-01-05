@@ -1,0 +1,20 @@
+
+EXPERIMENT LOG TEMPLATE
+
+Hypothesis:
+We believe ________ will improve ________ for ________.
+
+Change Implemented:
+-
+
+Metric to Measure:
+-
+
+Result:
+(Success / Failure / Inconclusive)
+
+Learning:
+-
+
+Next Action:
+-

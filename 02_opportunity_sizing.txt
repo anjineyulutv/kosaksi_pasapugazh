@@ -1,0 +1,20 @@
+
+OPPORTUNITY SIZING TEMPLATE
+
+Problem Space:
+(Describe the problem area)
+
+Target Audience:
+(Who experiences this problem?)
+
+TAM (Total Addressable Market):
+(High-level estimation)
+
+SAM (Serviceable Available Market):
+(Subset relevant to Kosaksi)
+
+SOM (Serviceable Obtainable Market):
+(Realistic initial reach)
+
+Strategic Takeaway:
+(Why this opportunity matters)

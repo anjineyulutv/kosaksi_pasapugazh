@@ -1,0 +1,24 @@
+
+GTM EXPERIMENT TEMPLATE
+
+Channel:
+(College chapter / Partner / Community)
+
+Hypothesis:
+-
+
+Execution:
+(What was done?)
+
+Metrics Tracked:
+- Activation
+- Retention
+
+Results:
+-
+
+Learnings:
+-
+
+Decision:
+(Double down / Iterate / Stop)

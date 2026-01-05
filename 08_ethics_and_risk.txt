@@ -1,0 +1,19 @@
+
+ETHICS & RISK TEMPLATE
+
+Potential Risks:
+- Bias
+- Misuse
+- Data issues
+
+Affected Users:
+-
+
+Mitigation Strategies:
+-
+
+Partner Alignment:
+(People+AI / Others)
+
+Review Outcome:
+(Approved / Needs revision)

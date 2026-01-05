@@ -1,0 +1,21 @@
+
+PRODUCT ANALYTICS TEMPLATE
+
+North Star Metric:
+-
+
+Funnel Stages:
+1. Joined
+2. Started
+3. Completed
+4. Contributed
+
+Metrics:
+Stage | Count | Drop-off %
+------|-------|-----------
+
+Insights:
+-
+
+Action Items:
+-
